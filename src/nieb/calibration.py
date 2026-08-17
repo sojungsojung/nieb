@@ -168,8 +168,8 @@ def working_objective(prior: FloatArray, log_bf: FloatArray) -> float:
     return float(np.sum(terms))
 
 
-def manuscript_beta_grid(config: NIEBConfig) -> FloatArray:
-    """Return the two-part coarse beta grid stated in the manuscript."""
+def default_beta_grid(config: NIEBConfig) -> FloatArray:
+    """Return the two-part coarse beta grid."""
 
     low = np.arange(0.0, config.beta_low_stop, config.beta_low_step, dtype=float)
     high_steps = int(round((config.beta_high_stop - config.beta_low_stop) / config.beta_high_step))
@@ -185,11 +185,9 @@ def manuscript_beta_grid(config: NIEBConfig) -> FloatArray:
 def _refined_grid(best_beta: float, config: NIEBConfig) -> FloatArray:
     """Return 81 equally spaced local beta values around the coarse optimum.
 
-    The manuscript specifies 81 values "around the best grid point" but does
-    not state the half-width. This implementation uses one local coarse-grid
-    step on each side: 0.002 below 1 and 0.05 at or above 1. The choice is
-    exposed through the grid constants and documented in
-    ``docs/IMPLEMENTATION_NOTES.md``.
+    The window is one local coarse-grid step on each side, 0.002 below 1 and
+    0.05 at or above 1, so the coarse optimum is re-evaluated and refinement can
+    only improve the objective. The constants are exposed through the config.
     """
 
     step = (
@@ -263,7 +261,7 @@ def fit_network_informed_prior(
 
     n = x.size
     target_total = float(n * pi_base)
-    beta_grid = manuscript_beta_grid(config)
+    beta_grid = default_beta_grid(config)
     coarse_alphas, coarse_objectives = _evaluate_grid(
         beta_grid, x, lbf, target_total, config
     )

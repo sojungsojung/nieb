@@ -4,15 +4,15 @@ import numpy as np
 
 from nieb.calibration import (
     fit_network_informed_prior,
-    manuscript_beta_grid,
+    default_beta_grid,
     solve_alpha,
 )
 from nieb.config import NIEBConfig
 
 
-def test_manuscript_grid_contains_expected_segments() -> None:
+def test_default_grid_contains_expected_segments() -> None:
     config = NIEBConfig()
-    grid = manuscript_beta_grid(config)
+    grid = default_beta_grid(config)
     assert grid[0] == 0.0
     assert np.isclose(grid[1] - grid[0], 0.002)
     assert 0.998 in grid

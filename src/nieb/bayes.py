@@ -35,7 +35,7 @@ def p_to_z(
 ) -> FloatArray:
     """Transform unsigned P values to ordered one-sided normal scores.
 
-    The manuscript defines ``z_i = Phi^{-1}(1 - p_i)``. ``scipy.stats.norm.isf``
+    The method defines ``z_i = Phi^{-1}(1 - p_i)``. ``scipy.stats.norm.isf``
     evaluates the same expression more stably in the upper tail.
 
     Both tails are clipped. The ceiling is not cosmetic. Genes that the upstream
@@ -101,7 +101,7 @@ def base_prior_from_threshold(
 
     Returns ``(pi_base, p_bonf, z_bonf, log_bf_bonf)``. The general form allows
     the family-wise threshold and local-FDR cutoff to differ, although the
-    primary manuscript analysis sets both to 0.05.
+    primary setting uses 0.05 for both.
     """
 
     if n_genes < 1:

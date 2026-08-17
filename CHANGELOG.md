@@ -2,7 +2,8 @@
 
 ## 0.1.0 — 2026-08-17
 
-- Initial public implementation of the NIEB core model.
-- Added fixed-sum prior calibration, manuscript beta grid, BIC-like network selection, local FDR, and posterior-FDR step-up selection.
-- Added batch fitting, null-correlation estimation, degree-preserving network rewiring, phenotype-label permutation, external-support rules, and simulation helpers.
-- Added reference tables and analysis templates corresponding to the submitted manuscript and supplemental tables.
+- Initial public release of the NIEB core model.
+- Fixed-sum prior calibration, beta-grid search, BIC-like network selection,
+  local FDR, and posterior-FDR step-up selection.
+- Single-phenotype and batch fitting, null-correlation estimation, and
+  descriptive network topology, through both a Python API and a command line.

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "NIEB: Network-informed empirical Bayes prioritization of gene-based rare-variant associations"
-message: "Please cite the accompanying manuscript when using this software."
+message: "Please cite this software if you use it."
 type: software
 authors:
   - family-names: Kim
@@ -12,13 +12,3 @@ version: 0.1.0
 date-released: 2026-08-17
 repository-code: "https://github.com/sojungsojung/nieb"
 license: MIT
-preferred-citation:
-  type: article
-  title: "NIEB: Network-informed empirical Bayes prioritization of gene-based rare-variant associations"
-  authors:
-    - family-names: Kim
-      given-names: Sojung
-    - family-names: Lee
-      given-names: Seunggeun
-  journal: "The American Journal of Human Genetics"
-  year: 2026

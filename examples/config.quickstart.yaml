@@ -1,5 +1,5 @@
-# Small grid for a fast demonstration only. Use analysis/config/analysis.example.yaml
-# (the manuscript defaults) for scientific analyses.
+# Small grid for a fast demonstration only. Use the NIEBConfig defaults for
+# scientific analyses.
 nieb:
   tau: 2.0
   familywise_alpha: 0.05

@@ -27,7 +27,7 @@ each phenotype/gene pair. An optional `phecode` column is retained.
 | `gene_b` | string | second endpoint |
 | `combined_score` | numeric | STRING confidence on the 0--1000 scale |
 
-Edges below 700 are removed by the manuscript default. Self-links are removed;
+Edges below 700 are removed by default. Self-links are removed;
 duplicate undirected pairs are collapsed by maximum score.
 
 ## Chromosome table
@@ -59,16 +59,3 @@ Important columns include:
 - `prioritized_lfdr`, `prioritized_posterior_fdr`;
 - `bonferroni_significant`, `nieb_addition`, `nieb_loss`;
 - phenotype-wide `alpha`, `beta`, and `network_selected`.
-
-## External evidence table
-
-The harmonized long table must contain `gene`, `phenotype`, and `source`, plus
-source-specific fields as applicable:
-
-- `classification` for ClinGen or GenCC;
-- `score` for Open Targets or DISEASES;
-- `color` for PanelApp;
-- `listed` and optional `database` for HPO/OMIM/Orphanet.
-
-The source-specific thresholds are listed in
-`analysis/reference/external_support_criteria.tsv`.

@@ -22,12 +22,9 @@ Main public functions:
 
 - `nieb.fit_nieb`: one phenotype;
 - `nieb.batch.fit_nieb_batch`: multiple phenotypes;
-- `nieb.fit_global_eb`: no-network shared-prior comparator;
-- `nieb.correlations.estimate_edge_correlations`;
-- `nieb.rewiring.rewire_edge_table`;
-- `nieb.permutation.phenotype_label_permutation`;
-- `nieb.external_support.summarize_external_support`;
-- `nieb.simulation`: phenotype-generation helpers.
+- `nieb.correlations.estimate_edge_correlations`: edge correlations from null
+  replicates;
+- `nieb.network_stats.summarize_network_topology`: descriptive topology.
 
 Command-line help:
 

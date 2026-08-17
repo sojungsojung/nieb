@@ -1,4 +1,4 @@
-"""Descriptive network-topology summaries used in the manuscript."""
+"""Descriptive topology summaries for a prepared network."""
 
 from __future__ import annotations
 

@@ -12,14 +12,14 @@
   exponentiation. This leaves the normalized weights unchanged.
 - **Fixed-sum feasibility.** A fit stops with a clear error if `n*pi_base` lies
   outside the total allowed by `[prior_min, prior_max]`. This can occur in tiny
-  toy datasets; the manuscript-scale analysis is feasible.
+  toy datasets. Genome-scale gene sets are comfortably feasible.
 - **Ties.** Beta grids are sorted and `numpy.argmax` selects the smallest beta
   among exact objective ties.
 - **Missing correlations/chromosomes.** Scientific runs are strict by default.
   A missing-correlation fallback exists only for exploratory use and is recorded
   in the fit summary.
-- **Same-chromosome edges.** They remain in the denominator exactly as described
-  in the manuscript, but their adjusted neighbor evidence equals `mu0`.
+- **Same-chromosome edges.** They remain in the softmax denominator, but their
+  adjusted neighbor evidence equals `mu0`.
 - **Dominant neighbor.** The code ranks neighbors by their additive contribution
   `a_ij*(tilde_b_ij-mu0)`, so the reported contributions sum to `s_i`.
 - **Working-model interpretation.** NIEB local FDR and the posterior-FDR step-up

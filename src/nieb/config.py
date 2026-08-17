@@ -1,6 +1,6 @@
 """Configuration objects for NIEB.
 
-The defaults reproduce the parameter values stated in the manuscript:
+The defaults are the primary parameter values of the method:
 
 * one-sided half-normal Bayes factor with ``tau = 2``;
 * phenotype-wise family-wise level 0.05;
@@ -88,7 +88,7 @@ class NIEBConfig:
         return asdict(self)
 
     @classmethod
-    def from_dict(cls, values: dict[str, Any]) -> "NIEBConfig":
+    def from_dict(cls, values: dict[str, Any]) -> NIEBConfig:
         """Create a configuration from a mapping, rejecting unknown keys."""
 
         known = set(cls.__dataclass_fields__)  # type: ignore[attr-defined]

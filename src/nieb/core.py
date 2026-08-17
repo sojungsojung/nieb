@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
@@ -150,7 +150,7 @@ def fit_nieb(
     correlations
         Undirected edge table with ``gene_a``, ``gene_b``, and ``correlation``.
     config
-        Numerical parameters. Defaults match the primary manuscript analysis.
+        Numerical parameters. Defaults are the primary method settings.
     phenotype
         Optional phenotype label copied into the summary and output table.
     return_all_contributions

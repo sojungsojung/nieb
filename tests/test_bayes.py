@@ -22,7 +22,7 @@ def test_closed_form_bayes_factor_matches_numerical_integration() -> None:
     tau = 2.0
     for z in [-1.0, 0.0, 1.5, 4.0]:
         marginal, _ = quad(
-            lambda delta: norm.pdf(z, loc=delta, scale=1.0)
+            lambda delta, z=z: norm.pdf(z, loc=delta, scale=1.0)
             * halfnorm.pdf(delta, scale=tau),
             0,
             np.inf,

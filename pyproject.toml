@@ -39,11 +39,6 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-analysis = [
-  "matplotlib>=3.8",
-  "pyarrow>=14",
-  "snakemake>=8",
-]
 dev = [
   "mypy>=1.10",
   "pytest>=8",

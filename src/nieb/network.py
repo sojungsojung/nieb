@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+import contextlib
+from collections.abc import Iterable
 from dataclasses import dataclass
-from typing import Iterable
 
 import numpy as np
 import pandas as pd
@@ -31,10 +32,8 @@ def normalize_chromosome(value: object) -> str:
     if text.lower().startswith("chr"):
         text = text[3:]
     if text.endswith(".0"):
-        try:
+        with contextlib.suppress(ValueError):
             text = str(int(float(text)))
-        except ValueError:
-            pass
     return text.upper()
 
 
@@ -171,7 +170,7 @@ def compute_network_scores(
     strict_chromosomes: bool = True,
     return_all_contributions: bool = False,
 ) -> NetworkScoreResult:
-    r"""Compute the manuscript's softmax-weighted one-hop network score.
+    r"""Compute the softmax-weighted one-hop network score.
 
     For each directed target--neighbor pair, the implementation calculates
 

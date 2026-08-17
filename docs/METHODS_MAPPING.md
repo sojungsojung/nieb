@@ -1,6 +1,6 @@
-# Mapping from the manuscript to the implementation
+# Mapping from the method definition to the implementation
 
-This document identifies where each submitted NIEB step is implemented.
+This document identifies where each step of the NIEB method is implemented.
 
 ## 1. P value to normal score
 
@@ -121,17 +121,3 @@ largest top-K set whose mean local FDR is at most 0.05.
 
 Implementation: `nieb.bayes.local_fdr`, `nieb.core.fit_nieb`, and
 `nieb.multiple_testing.posterior_fdr_step_up`.
-
-## 9. Network randomization
-
-`nieb.rewiring.rewire_edge_table` uses degree-preserving double-edge swaps,
-prevents self-links and duplicate links through the simple graph, and randomly
-permutes the original confidence-score multiset over rewired edges. The add-one
-P value is implemented in `empirical_randomization_p_value`.
-
-## 10. External support and phenotype-label permutation
-
-The six thresholds are implemented in `nieb.external_support`. Manual disease-
-concept harmonization remains an input. `nieb.permutation` shuffles phenotype
-labels across the 52 fixed gene entries, preserving phenotype counts and gene
-multiplicity, and applies the add-one empirical P value.

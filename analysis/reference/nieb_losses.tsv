@@ -1,7 +1,0 @@
-Phenotype / Trait	PheCode / UKB Field	CHR	GENE	Meta-SAIGE P-value	P / exome-wide threshold (fold)	NIEB lfdr	Network score s_i	External evidence (six-resource set)
-Myeloproliferative disease	200	5	DDX41	2.011e-06	0.728	0.0535	9.381	
-Purpura and other hemorrhagic conditions	287	20	SCAND1	1.844e-06	0.667	0.0531	1.240	
-Decreased white blood cell count	288.1	9	CEP78	1.344e-06	0.486	0.0523	0.848	
-Cataract	366	17	NUP85	2.531e-06	0.916	0.0585	4.636	
-Myocardial infarction	411.2	5	ZBED3	2.551e-06	0.923	0.0571	1.181	
-Cardiac dysrhythmias	427	15	GCOM1	2.403e-06	0.87	0.0591	0.000	

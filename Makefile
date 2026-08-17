@@ -10,11 +10,11 @@ test:
 	pytest -q
 
 lint:
-	ruff check src tests analysis/scripts
+	ruff check src tests
 
 format:
-	ruff format src tests analysis/scripts
-	ruff check --fix src tests analysis/scripts
+	ruff format src tests
+	ruff check --fix src tests
 
 example:
 	bash examples/run_quickstart.sh
