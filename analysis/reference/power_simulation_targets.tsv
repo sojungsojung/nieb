@@ -1,0 +1,18 @@
+Gene	Causal set	Target multiplier	Final gene-level variance target V_g	Number of causal variants	Final SAIGE-GENE+ recovery	Global π0 EB recovery	NIEB recovery
+RECK	1-gene set	0.5x	1.25E-3	134	0.05	0.09	0.05
+AP1G1	2-gene set	1x	2.5000000000000001E-3	80	0.46	0.53	0.59
+AP1S1	2-gene set	1x	2.5000000000000001E-3	19	0.53	0.56000000000000005	0.63
+BARD1	3-gene set	1x	2.5000000000000001E-3	143	0.51	0.56999999999999995	0.56999999999999995
+RAD51	3-gene set	0.5x	1.25E-3	28	0.08	0.09	0.11
+TOPBP1	3-gene set	2x	5.0000000000000001E-3	185	0.13	0.17	0.19
+CASP14	4-gene set	0.5x	1.25E-3	43	0.1	0.11	0.12
+FLG	4-gene set	1x	2.5000000000000001E-3	1196	0.5	0.53	0.56999999999999995
+FLG2	4-gene set	2x	5.0000000000000001E-3	395	0.37	0.48	0.46
+KLK5	4-gene set	0.5x	1.25E-3	45	0.16	0.17	0.22
+CREBBP	5-gene set	1x	2.5000000000000001E-3	308	0.26	0.32	0.43
+NCOA1	5-gene set	1x	2.5000000000000001E-3	177	0.39	0.43	0.56999999999999995
+NCOA2	5-gene set	1x	2.5000000000000001E-3	170	0.21	0.23	0.31
+NCOR2	5-gene set	2x	5.0000000000000001E-3	463	0.4	0.48	0.52
+PPARG	5-gene set	1x	2.5000000000000001E-3	56	0.5	0.56999999999999995	0.68
+Overall	all 15 genes		0.04	3442	0.31	0.35499999999999998	0.40100000000000002
+Note	Target multipliers and gene-level variance targets were fixed before the final comparison; the reported recoveries use the same 100 replicates summarized in Figure 3.						

@@ -1,0 +1,6 @@
+Phenotype-wise rule	Total prioritized pairs	Pairs with external support	External-support fraction	Formal interpretation	Reference
+Meta-SAIGE at exome-wide threshold	231	149	0.64500000000000002	Family-wise threshold within phenotype	Figure S4B
+Benjamini–Hochberg FDR 0.05	363	182	0.501	Frequentist FDR procedure	Figure S4B
+Nominal IHW 0.05	362	185	0.51100000000000001	Descriptive only; covariate is data-derived	Figure S4B
+NIEB local FDR < 0.05	277	196	0.70799999999999996	Model-based prioritization rule	Figure S4B
+NIEB posterior-FDR step-up	399	240	0.60199999999999998	Model-based posterior expected FDP rule; not frequentist FDR control	Figure S4B

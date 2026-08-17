@@ -1,0 +1,19 @@
+# Small grid for a fast demonstration only. Use analysis/config/analysis.example.yaml
+# (the manuscript defaults) for scientific analyses.
+nieb:
+  tau: 2.0
+  familywise_alpha: 0.05
+  lfdr_threshold: 0.05
+  posterior_fdr_threshold: 0.05
+  string_score_threshold: 700.0
+  string_score_scale: 1000.0
+  prior_min: 1.0e-5
+  prior_max: 0.5
+  beta_low_stop: 0.1
+  beta_low_step: 0.05
+  beta_high_stop: 0.2
+  beta_high_step: 0.1
+  beta_refine_points: 5
+  same_chromosome_baseline: true
+  strict_correlations: true
+  strict_chromosomes: true

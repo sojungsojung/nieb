@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and builds
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*~
+
+# Analysis outputs and controlled data
+results/
+work/
+logs/
+data/private/
+data/raw/
+*.bgen
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.bcf
+*.sav
+*.rds
+*.RData
+
+# Snakemake
+.snakemake/

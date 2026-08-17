@@ -1,0 +1,7 @@
+Source	Accept criterion (`supported` threshold)	Evidence type	Public source / download URL	License	Catalogue role	Contributing supported pairs (approx.)
+ClinGen Gene–Disease Validity	Classification ∈ {Limited, Moderate, Strong, Definitive}	Expert clinical curation (Mendelian)	https://search.clinicalgenome.org/kb/gene-validity	Creative Commons (CC0 / CC-BY)	Headline 6-source	~440
+Open Targets	Overall association score ≥ 0.5	Integrated multi-evidence (GWAS, literature, animal, RNA, drug)	https://platform.opentargets.org/downloads	CC0	Headline 6-source	~4,100 (single source) + multi-source overlap
+DISEASES (Jensen lab)	Integrated score ≥ 3.0	Text-mining + curated databases integration	https://diseases.jensenlab.org/Downloads	Open access	Headline 6-source	~100,750 (dominant single source)
+GenCC	Classification ∈ {Moderate, Strong, Definitive}	Submission-aggregated clinical curation (multi-society)	https://thegencc.org/download.html	Custom open-data (attribution required)	Headline 6-source	~1,000
+PanelApp (Genomics England)	Green entry	Clinical panel curation (UK / Australia)	https://panelapp.genomicsengland.co.uk/api/	Open access (attribution required)	Headline 6-source	~1,600
+HPO genes_to_disease	Gene listed for a fuzzy-matched OMIM:* or ORPHA:* disease	Redistribution of OMIM Mendelian + Orphanet rare-disease associations under HPO's permissive license	https://github.com/obophenotype/human-phenotype-ontology/releases	Permissive (Creative Commons)	Headline 6-source	+180 newly supported pairs over the prior 5-source build (2026-04-22)
