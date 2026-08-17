@@ -3,8 +3,8 @@ from __future__ import annotations
 import numpy as np
 
 from nieb.calibration import (
-    fit_network_informed_prior,
     default_beta_grid,
+    fit_network_informed_prior,
     solve_alpha,
 )
 from nieb.config import NIEBConfig
