@@ -33,7 +33,7 @@ frequentist FDR or FWER control.
 Python 3.10 or later is required.
 
 ```bash
-git clone https://github.com/sojungsojung/nieb.git
+git clone https://github.com/leelabsg/nieb.git
 cd nieb
 python -m pip install -e .
 ```
